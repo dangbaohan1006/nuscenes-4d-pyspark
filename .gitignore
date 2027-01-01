@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+tmp/
+ket_qua/
+
+# Du lieu lon: lay o muc Releases, xem README
+data/*
+!data/nuscenes/
+data/nuscenes/*
+!data/nuscenes/LICENSE
+lake/*_10/
+lake/*_thu/
+lake/**/*.parquet
+lake/**/*.pt
+lake/**/*.npz
+lake/**/*.json
+!lake/ablation/noise.json
+lake/**/_SUCCESS
+lake/**/*.crc
+lake/**/metadata/

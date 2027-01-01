@@ -1,0 +1,61 @@
+﻿đặc trưng,lớp,5%,25%,trung vị,75%,95%
+lidar_height,xe con,0.028,0.669,1.107,1.422,1.761
+lidar_height,xe tải,0.055,1.181,1.785,2.635,3.572
+lidar_height,xe buýt,0.084,1.63,2.462,2.987,3.578
+lidar_height,rơ moóc,0.109,1.592,2.522,3.395,4.059
+lidar_height,xe công trình,0.093,1.267,2.045,2.827,3.744
+lidar_height,người đi bộ,0.494,0.89,1.205,1.452,1.682
+lidar_height,xe máy,0.387,0.69,0.945,1.211,1.523
+lidar_height,xe đạp,0.28,0.608,0.824,1.056,1.59
+lidar_height,cọc tiêu,0.247,0.517,0.745,1.005,1.188
+lidar_height,rào chắn,0.024,0.389,0.647,0.818,0.996
+lidar_major,xe con,0.384,0.645,0.984,1.18,1.438
+lidar_major,xe tải,0.546,0.897,1.335,1.724,2.555
+lidar_major,xe buýt,0.639,0.969,1.947,2.781,3.629
+lidar_major,rơ moóc,0.478,0.796,1.902,3.457,4.609
+lidar_major,xe công trình,0.467,0.796,1.192,1.79,3.082
+lidar_major,người đi bộ,0.091,0.121,0.144,0.173,0.236
+lidar_major,xe máy,0.218,0.348,0.46,0.537,0.653
+lidar_major,xe đạp,0.178,0.304,0.371,0.432,0.518
+lidar_major,cọc tiêu,0.038,0.057,0.077,0.109,0.162
+lidar_major,rào chắn,0.321,0.541,0.642,0.853,0.965
+lidar_intensity,xe con,1.688,3.812,7.878,18.5,40.401
+lidar_intensity,xe tải,3.097,10.667,22.085,35.896,61.273
+lidar_intensity,xe buýt,7.975,16.865,25.4,37.603,59.219
+lidar_intensity,rơ moóc,8.528,18.712,27.4,40.0,63.0
+lidar_intensity,xe công trình,6.5,12.778,19.417,28.0,44.152
+lidar_intensity,người đi bộ,10.875,18.778,27.2,41.833,62.461
+lidar_intensity,xe máy,1.857,4.0,8.0,15.556,28.831
+lidar_intensity,xe đạp,2.835,7.069,13.125,21.0,38.065
+lidar_intensity,cọc tiêu,10.167,28.0,43.0,62.0,109.042
+lidar_intensity,rào chắn,4.0,9.1,16.8,29.417,54.0
+radar_rcs,xe con,-2.5,1.0,4.353,8.667,15.786
+radar_rcs,xe tải,-1.2,2.714,6.5,11.19,19.227
+radar_rcs,xe buýt,-0.214,3.377,6.976,10.833,17.833
+radar_rcs,rơ moóc,-0.451,3.7,7.667,12.556,19.786
+radar_rcs,xe công trình,-0.741,3.65,7.75,12.375,20.073
+radar_rcs,người đi bộ,-3.5,-1.0,1.5,4.4,12.5
+radar_rcs,xe máy,-3.5,-0.5,2.25,5.571,11.849
+radar_rcs,xe đạp,-3.5,-1.0,2.0,5.5,12.792
+radar_rcs,cọc tiêu,-4.0,-1.25,1.625,5.429,12.5
+radar_rcs,rào chắn,-3.75,-1.0,1.833,5.6,12.5
+radar_speed,xe con,0.001,0.068,0.117,0.697,9.327
+radar_speed,xe tải,0.001,0.07,0.116,0.378,7.808
+radar_speed,xe buýt,0.001,0.093,0.516,4.233,8.509
+radar_speed,rơ moóc,0.001,0.069,0.102,0.173,4.992
+radar_speed,xe công trình,0.001,0.059,0.088,0.14,0.431
+radar_speed,người đi bộ,0.006,0.091,0.257,0.925,1.468
+radar_speed,xe máy,0.007,0.064,0.106,0.395,10.259
+radar_speed,xe đạp,0.001,0.062,0.107,0.208,5.025
+radar_speed,cọc tiêu,0.0,0.047,0.079,0.123,0.214
+radar_speed,rào chắn,0.001,0.053,0.086,0.135,0.242
+cam_orange,xe con,0.001,0.004,0.011,0.024,0.066
+cam_orange,xe tải,0.001,0.006,0.014,0.029,0.072
+cam_orange,xe buýt,0.002,0.008,0.019,0.044,0.127
+cam_orange,rơ moóc,0.001,0.007,0.018,0.046,0.114
+cam_orange,xe công trình,0.003,0.018,0.04,0.07,0.125
+cam_orange,người đi bộ,0.001,0.008,0.021,0.045,0.107
+cam_orange,xe máy,0.0,0.005,0.014,0.03,0.079
+cam_orange,xe đạp,0.001,0.008,0.02,0.039,0.085
+cam_orange,cọc tiêu,0.008,0.037,0.067,0.109,0.189
+cam_orange,rào chắn,0.001,0.012,0.038,0.082,0.176

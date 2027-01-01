@@ -1,0 +1,10 @@
+﻿Kiểm tra,Số hộp,Cách xử lý,%
+Mã hộp bị trùng,0,Không cần xử lý,0.0
+Một vật thể có hai hộp trong cùng khung hình,0,Không cần xử lý,0.0
+Kích thước bằng 0 hoặc âm,0,Không cần xử lý,0.0
+Thiếu vị trí hoặc hướng,0,Không cần xử lý,0.0
+Khung hình không có trong file_index,0,Không cần xử lý,0.0
+"Thuộc lớp quá hiếm, ngoài 10 lớp chuẩn",33778,Bỏ khi phân tích theo lớp và khi học máy,2.9
+"Thiếu vận tốc: chỉ có một khung, hoặc hai khung cách nhau quá lâu",3443,Không dùng để so vận tốc,0.3
+Tốc độ khó tin so với loại vật thể,586,Xem mục dưới,0.05
+Không có điểm LiDAR lẫn radar ở keyframe,180448,Xem bảng lọc ở mục 4,15.47

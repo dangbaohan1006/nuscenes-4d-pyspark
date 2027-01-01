@@ -1,0 +1,6 @@
+﻿Bước,Số hộp,% so với ban đầu
+Mọi hộp 3D ở keyframe,1166187,100.0
+Sau khi bỏ lớp quá hiếm,1132409,97.1
+Sau khi bỏ hộp không có điểm LiDAR lẫn radar,955432,81.9
+    trong đó: tập train,797179,68.4
+    trong đó: tập validation,158253,13.6

@@ -1,0 +1,6 @@
+﻿cách tối ưu,số bước,loss đầu,loss cuối,số bước loss tăng
+"gd, learning rate 0.03",100,2.673,2.1337,0
+"gd, learning rate 0.3",100,2.673,1.531,0
+"gd, learning rate 3",100,2.673,1.069,29
+"gd, learning rate 30",100,2.673,1.7451,50
+L-BFGS,100,2.673,0.7758,0
